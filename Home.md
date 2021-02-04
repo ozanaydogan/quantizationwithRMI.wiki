@@ -1,1 +1,1 @@
-RMI ile istemciden alınan görüntü sunucuya gönderilerek octree algoritmasıyla quantlama işlemi yapılıp tekrar istemciye gönderilmesi.!!
+RMI ile istemciden alınan görüntü sunucuya gönderilerek octree algoritmasıyla quantlama işlemi yapılıp tekrar istemciye gönderilmesi.
